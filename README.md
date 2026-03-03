@@ -87,3 +87,4 @@ slide-screenshot-app/
 6. Find your screenshots in the `screenshots/` folder
 
 Perfect for automatically documenting presentations without manual intervention! 🎯
+
